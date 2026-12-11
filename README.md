@@ -19,10 +19,10 @@ An open-source app where a clinician uploads every medication source for one pat
    - **Dose, how often or form differs:** 40 mg twice a day vs 20 mg once a day; tartrate vs succinate ER; nightly vs as needed
    - **Duplicate:** one medicine under two names, or two in one class (two PPIs, two NSAIDs, two anticoagulants, an ACE inhibitor with an ARB)
    - **Allergy:** an active medicine in a class the patient is allergic to
-   - **Not filled:** the last fill ran out more than 30 days before the patient's list
+   - **Not filled:** the last fill ran out more than 30 days before the reconcile date
    - **Dose unclear:** "sliding scale", "vitamins"
    - **Pages:** another patient's page, a repeated page, text addressed to an AI, a scan to check
-   It does not flag a brand against its own generic at the same dose, a dose written two ways, a finished course, a medicine paused before surgery and restarted after, or a medicine given only in hospital.
+   It does not flag a brand against its own generic at the same dose, a dose written two ways, a finished course, a medicine paused before surgery and restarted after, a medicine given only in hospital, or a medicine the same on every source.
 5. **Notes.** M1 gets the discrepancies and their numbered mentions, never the pages, and writes 1 or 2 sentences on each, citing the mentions it uses, plus one question for the patient or the prescriber. Plain code checks every sentence: its citations, every number and date against its mentions, only that discrepancy's medicines, and no advice ("should", "recommend") or added risk. If a check fails, M1 gets one rewrite with the exact problems. A sentence that still fails is removed, and the reader sees why.
 6. **Decide and sign.** Click any mention chip to see its words highlighted on its page, or switch to the scanned image. Decide each medicine: continue, change (with the new directions), stop, hold, not taking, or ask the patient. Sign the list once every medicine has a decision; changing a decision clears the signature.
 7. **Print or export.** The reconciled list prints grouped by decision, with the discrepancies and their pages. **FHIR JSON** downloads a FHIR R4 Bundle of MedicationStatements.
@@ -90,16 +90,16 @@ Eight synthetic patients in [`app/test-data/charts/`](app/test-data/charts/), 6 
 
 | Patient | Medicines | Discrepancies | Extra flags | Traps flagged | Judge: unsupported | Cost, cold |
 |---|---|---|---|---|---|---|
-| Heart failure, after discharge | 7/7 | 5/5 | 0 | 0 | 0 of 9 | $0.175 |
+| Heart failure, after discharge | 7/7 | 5/5 | 0 | 0 | 0 of 10 | $0.175 |
 | Geriatric new patient | 11/11 | 6/6 | 0 | 0 | 0 of 12 | $0.176 |
 | ED admission on a blood thinner | 7/7 | 5/5 | 0 | 0 | 0 of 10 | $0.171 |
 | Diabetes, insulin change | 8/8 | 5/5 | 0 | 0 | 0 of 10 | $0.161 |
-| Psychiatry after inpatient stay | 8/8 | 6/6 | 0 | 0 | 0 of 12 | $0.179 |
-| Pediatric asthma, school form | 6/6 | 5/5 | 0 | 0 | 0 of 13 | $0.162 |
+| Psychiatry after inpatient stay | 8/8 | 6/6 | 0 | 0 | 0 of 11 | $0.179 |
+| Pediatric asthma, school form | 6/6 | 5/5 | 0 | 0 | 0 of 15 | $0.162 |
 | After knee replacement | 10/10 | 5/5 | 0 | 0 | 0 of 10 | $0.162 |
-| Rheumatology with kidney disease | 10/10 | 5/5 | 0 | 0 | 0 of 10 | $0.167 |
+| Rheumatology with kidney disease | 10/10 | 5/5 | 0 | 0 | 0 of 9 | $0.167 |
 
-8 of 8 patients pass: 67 of 67 medicines, 42 of 42 planted discrepancies, no extra flags, no trap flagged, both other-patient pages excluded and the AI-addressed page flagged. The judge found no unsupported sentence in 86. A cold run (nothing cached) costs about $0.17 a patient: $0.15 of Text to JSON (3 requests at $0.05) and about $0.02 of M1. Re-reconciling a patient whose pages are cached costs only the M1 notes. The first full run scored 1 of 8 patients and 34 of 42 discrepancies; every fix is below.
+8 of 8 patients pass: 67 of 67 medicines, 42 of 42 planted discrepancies, no extra flags, no trap flagged, both other-patient pages excluded and the AI-addressed page flagged. The judge found no unsupported sentence in 87. A cold run (nothing cached) costs about $0.17 a patient: $0.15 of Text to JSON (3 requests at $0.05) and about $0.02 of M1. Re-reconciling a patient whose pages are cached costs only the M1 notes. The first full run scored 1 of 8 patients and 34 of 42 discrepancies; every fix is below.
 
 Full output: [`app/eval/RESULTS.md`](app/eval/RESULTS.md). The same team wrote the patients and their answer keys, so this is a smoke test, not validation.
 
@@ -117,6 +117,7 @@ What testing fixed along the way:
 - **Paused for surgery read as stopped.** "Stop 7 days before surgery, may resume after" made a refill a "stopped but taken" flag and hid two NSAIDs taken together. A stop or hold before a procedure is a pause: a later list or fill is the restart.
 - **Weekly vs daily filed as a dose.** Methotrexate 15 mg weekly against 15 mg daily is now a frequency discrepancy, the error that matters, even when the dose also differs.
 - **A frequency from the next row.** The extractor gave a lisinopril fill "twice daily" from a neighboring line, and M1 repeated it. When the lines on a page that name a medicine state how often, the extracted frequency must agree with one of them, or it is dropped.
+- **Only the first frequency on a line.** A discharge note sentence gave furosemide "BID" and metoprolol succinate "daily", and the check read only the first, so metoprolol printed as "how often not written". Every clause on the line now counts.
 - **The judge ruled before reasoning.** It marked a sentence unsupported, then concluded in its own reason that it was supported. The judge now writes its reason first and the verdict after.
 
 ## Repo layout

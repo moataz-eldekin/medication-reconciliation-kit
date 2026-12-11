@@ -162,7 +162,8 @@ export function buildMentions(chart: Pick<Chart, "patient" | "pages" | "reconcil
       // Grounding: when the lines on this page that name the medicine state how often, the extracted
       // frequency must agree with one of them ("twice daily" pulled from the next row is dropped).
       const named = linesNaming(text.get(at.page) ?? "", written);
-      const onLines = named.map((l) => timesOf(l).times).filter((v): v is string => Boolean(v));
+      // Every clause counts: "furosemide 40 mg BID, metoprolol succinate ER 50 mg daily" states both.
+      const onLines = named.flatMap((l) => l.split(/[.;|]|,(?!\d{3})/)).map((c) => timesOf(c).times).filter((v): v is string => Boolean(v));
       const read = timesOf(frequency);
       const grounded = !read.times || !onLines.length || onLines.some((v) => sameTimes(v, read.times));
       const t = grounded ? read : { times: null, prn: read.prn };
