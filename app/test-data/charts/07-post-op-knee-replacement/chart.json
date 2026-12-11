@@ -1,0 +1,7 @@
+{
+  "title": "Two-week check after total knee replacement",
+  "description": "Patricia Lindqvist, 66, at her 2-week visit after a right total knee replacement, with the PCP pre-op evaluation and medicine list, the pre-admission clinic home medicine list, the hospital discharge summary, the surgeon's discharge prescriptions, a pharmacy fill history and her own scanned medicine list; it tests duplicate NSAIDs, frequency, an opioid dose mismatch, a held home medicine never addressed after surgery and unnamed supplements, and that a hospital-only antibiotic is not flagged.",
+  "patient": { "name": "Patricia Lindqvist", "dob": "1960-07-14", "sex": "female" },
+  "reconcile": { "date": "2026-11-23", "setting": "Post-operative orthopedic clinic visit" },
+  "scanned": [6]
+}

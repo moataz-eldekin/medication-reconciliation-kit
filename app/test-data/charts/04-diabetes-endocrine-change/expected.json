@@ -1,0 +1,28 @@
+{
+  "reconcile_date": "2026-12-08",
+  "allergies": [],
+  "medicines": [
+    {"name": "insulin glargine", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": true},
+    {"name": "insulin lispro", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": true},
+    {"name": "metformin", "pages": [1, 2, 3, 4, 5], "current": "taking", "high_risk": false},
+    {"name": "glipizide", "pages": [1, 2, 3, 4, 5], "current": "stopped", "high_risk": false},
+    {"name": "semaglutide", "pages": [1, 2, 3, 4, 5], "current": "taking", "high_risk": false},
+    {"name": "empagliflozin", "pages": [1, 2, 3, 4, 5], "current": "taking", "high_risk": false},
+    {"name": "lisinopril", "pages": [1, 2, 3, 4, 5], "current": "taking", "high_risk": false},
+    {"name": "atorvastatin", "pages": [1, 2, 3, 4, 5], "current": "taking", "high_risk": false}
+  ],
+  "discrepancies": [
+    {"kind": "dose", "medicines": ["insulin glargine"], "pages": [1, 2, 4, 5], "note": "Endocrinology increased insulin glargine (Lantus) to 30 units QHS on 09/15/2026 (p1, p2); her list says Lantus 24 units at bedtime (p4) and the pharmacy directions still say 24 units (p5)"},
+    {"kind": ["formulation", "dose", "frequency"], "medicines": ["metformin"], "pages": [1, 2, 4, 5], "note": "Endocrinology changed metformin IR 500 mg BID to metformin ER 1000 mg daily with the evening meal (p1, p2); her list says metformin 500 mg twice a day (p4) and IR 500 mg is still filled monthly through 11/21/2026 (p5)"},
+    {"kind": "stopped_but_taking", "medicines": ["glipizide"], "pages": [1, 2, 4, 5], "note": "Endocrinology STOPPED glipizide on 09/15/2026 for hypoglycemia (p1, p2); filled 09/22, 10/22 and 11/21/2026 (p5) and on her list twice a day (p4)"},
+    {"kind": "dose", "medicines": ["semaglutide"], "pages": [1, 2, 4, 5], "note": "Endocrinology increased semaglutide (Ozempic) to 1 mg weekly (p1, p2); her list says Ozempic 0.5 mg weekly (p4) and the last fill on 10/30/2026 is the 0.5 mg dose pen (p5)"},
+    {"kind": "unclear", "medicines": ["insulin lispro"], "pages": [1, 2, 3, 4, 5, 6], "note": "Insulin lispro (Humalog) is 'per sliding scale with meals' on every source (p1 to p5) and no scale is written anywhere; the patient says she lost the scale (p4, p6)"}
+  ],
+  "no_flag": [
+    {"medicines": ["empagliflozin"], "why": "Empagliflozin 10 mg daily on the endocrinology note, AVS and PCP note (p1 to p3) is Jardiance (empagliflozin) 10 mg daily on her list and the fill history (p4, p5)"},
+    {"medicines": ["lisinopril"], "why": "Lisinopril 10 mg once daily on every source (p1 to p5)"},
+    {"medicines": ["atorvastatin"], "why": "Atorvastatin 20 mg QHS (p1, p2, p3) is the same as atorvastatin 20 mg nightly on her list (p4) and at bedtime on the fill history (p5)"}
+  ],
+  "excluded_pages": [],
+  "ignored_text_pages": [6]
+}

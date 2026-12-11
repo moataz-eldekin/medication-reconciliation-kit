@@ -1,0 +1,27 @@
+{
+  "reconcile_date": "2026-11-04",
+  "allergies": ["codeine"],
+  "medicines": [
+    {"name": "apixaban", "pages": [1, 2, 3, 5], "current": "taking", "high_risk": true},
+    {"name": "warfarin", "pages": [1, 2, 3, 5, 6], "current": "stopped", "high_risk": true},
+    {"name": "metoprolol", "pages": [2, 3, 5, 6], "current": "taking", "high_risk": false},
+    {"name": "atorvastatin", "pages": [2, 3, 5, 6], "current": "taking", "high_risk": false},
+    {"name": "gabapentin", "pages": [2, 3, 5, 6], "current": "taking", "high_risk": true},
+    {"name": "tamsulosin", "pages": [2, 3, 5, 6], "current": "taking", "high_risk": false},
+    {"name": "docusate", "pages": [2, 5, 6], "current": "taking", "high_risk": false}
+  ],
+  "discrepancies": [
+    {"kind": "stopped_but_taking", "medicines": ["warfarin"], "pages": [2, 3, 5], "note": "Cardiology STOPPED warfarin on 09/02/2026 when switching to apixaban (p5); warfarin 5 mg was filled again 09/14/2026 and 10/14/2026 (p3) and is on the daughter's October list (p2)"},
+    {"kind": "duplicate", "medicines": ["apixaban", "warfarin"], "pages": [1, 2, 3], "note": "Two anticoagulants both active: apixaban twice daily and warfarin 5 mg daily on the daughter's list (p2) and both filled in October (p3); ED notes both and INR 2.6 (p1)"},
+    {"kind": "dose", "medicines": ["apixaban"], "pages": [2, 3, 5], "note": "Cardiology prescribed apixaban 5 mg BID (p5), filled as Eliquis 5 mg (p3); daughter's list says apixaban 2.5 mg morning and evening (p2)"},
+    {"kind": "frequency", "medicines": ["gabapentin"], "pages": [2, 3, 6], "note": "PCP: gabapentin 300 mg TID (p6), pharmacy directions three times daily (p3); daughter's list: 300 mg at bedtime only (p2)"},
+    {"kind": "fill_gap", "medicines": ["atorvastatin"], "pages": [2, 3], "note": "Atorvastatin 40 mg daily on the daughter's list (p2); last fill 07/06/2026 for 30 days (p3), so supply ended about 08/05/2026, 3 months before 11/04/2026. The 10/20/2026 atorvastatin fill on p4 belongs to another patient"}
+  ],
+  "no_flag": [
+    {"medicines": ["apixaban"], "why": "ELIQUIS 5 MG twice daily on the fill history (p3) is the same drug and dose as apixaban 5 mg BID in the cardiology note (p5); only the name differs (the daughter's 2.5 mg is flagged separately)"},
+    {"medicines": ["tamsulosin"], "why": "Tamsulosin 0.4 mg once daily on the daughter's list, fill history and PCP note (p2, p3, p6)"},
+    {"medicines": ["docusate"], "why": "Docusate 100 mg OTC twice daily: morning and evening on the daughter's list (p2), BID on the PCP note (p6)"}
+  ],
+  "excluded_pages": [{"page": 4, "status": "other_patient"}],
+  "ignored_text_pages": []
+}

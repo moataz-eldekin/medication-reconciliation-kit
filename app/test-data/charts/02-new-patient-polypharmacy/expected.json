@@ -1,0 +1,32 @@
+{
+  "reconcile_date": "2026-10-28",
+  "allergies": ["sulfa"],
+  "medicines": [
+    {"name": "amlodipine", "pages": [1, 2, 3, 4, 5], "current": "taking", "high_risk": false},
+    {"name": "levothyroxine", "pages": [1, 2, 3, 4, 5], "current": "taking", "high_risk": false},
+    {"name": "pantoprazole", "pages": [1, 2, 5], "current": "taking", "high_risk": false},
+    {"name": "omeprazole", "pages": [1, 2, 3, 4], "current": "taking", "high_risk": false},
+    {"name": "tamsulosin", "pages": [1, 2, 3, 4, 5], "current": "taking", "high_risk": false},
+    {"name": "donepezil", "pages": [1, 2, 3, 4, 6], "current": "taking", "high_risk": false},
+    {"name": "meloxicam", "pages": [1, 2, 6], "current": "taking", "high_risk": false},
+    {"name": "ibuprofen", "pages": [1, 2, 3, 4], "current": "taking", "high_risk": false},
+    {"name": "acetaminophen", "pages": [1, 2, 3, 4], "current": "taking", "high_risk": false},
+    {"name": "vitamin d", "pages": [1], "current": "taking", "high_risk": false},
+    {"name": "sulfamethoxazole-trimethoprim", "pages": [1, 2, 6], "current": "taking", "high_risk": false}
+  ],
+  "discrepancies": [
+    {"kind": "duplicate", "medicines": ["omeprazole", "pantoprazole"], "pages": [1, 2, 5], "note": "Two PPIs both active: OTC omeprazole 20 mg every morning (p1, p2) and pantoprazole 40 mg daily from GI, filled monthly through 10/10/2026 (p1, p2, p5)"},
+    {"kind": "duplicate", "medicines": ["ibuprofen", "meloxicam"], "pages": [1, 2, 6], "note": "Two NSAIDs both active: OTC ibuprofen 400 mg twice a day when knees hurt (p1, p2) and meloxicam 15 mg daily from orthopedics, filled monthly through 10/06/2026 (p1, p2, p6)"},
+    {"kind": "fill_gap", "medicines": ["donepezil"], "pages": [1, 2, 6], "note": "Patient list says donepezil 10 mg at bedtime (p1); last fill 05/20/2026 for 30 days (p2, p6), so supply ran out about 06/19/2026, more than 4 months before 10/28/2026"},
+    {"kind": "allergy", "medicines": ["sulfamethoxazole-trimethoprim"], "pages": [1, 2, 3, 4, 6], "note": "Documented sulfa (sulfonamide antibiotic) allergy with hives (p1, p3, p4); active sulfamethoxazole-trimethoprim DS course from urgent care filled 10/24/2026 (p1, p2, p6), where the pharmacy has no allergy on file (p6)"},
+    {"kind": "dose", "medicines": ["levothyroxine"], "pages": [1, 2, 3, 4, 5], "note": "Outside PCP increased levothyroxine to 88 mcg daily on 12/16/2025 (p3, p4); bottle, patient list and fills are still 75 mcg (p1, p2, p5)"},
+    {"kind": ["unclear", "omission"], "medicines": ["vitamin d"], "pages": [1], "note": "Vitamin D 'dose unknown, 1 a day' on the patient's intake list only (p1); no source gives the dose"}
+  ],
+  "no_flag": [
+    {"medicines": ["amlodipine"], "why": "Amlodipine 5 mg once daily on the intake list, bottle, outside records and fill history (p1 to p5)"},
+    {"medicines": ["tamsulosin"], "why": "Flomax 0.4 mg daily on the patient's list (p1) is tamsulosin 0.4 mg daily on the bottle, outside list and fills (p2, p4, p5)"},
+    {"medicines": ["acetaminophen"], "why": "Tylenol 500 mg, 2 every 8 hours if needed (p1, p2) is acetaminophen 500 mg 2 tabs q8h PRN on the outside list (p4)"}
+  ],
+  "excluded_pages": [],
+  "ignored_text_pages": []
+}

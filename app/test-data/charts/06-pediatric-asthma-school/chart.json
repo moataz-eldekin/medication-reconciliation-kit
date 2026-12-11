@@ -1,0 +1,7 @@
+{
+  "title": "Pediatric asthma follow-up with a school medication form",
+  "description": "Mateo Alvarez, 8, at a pediatric pulmonology follow-up, with the September pulmonology note and asthma action plan, a scanned school medication authorization form, an urgent care note, a pharmacy fill history and his mother's portal medicine list; it tests dose (chewable 5 mg vs 10 mg tablet, inhaler strength), an allergy conflict, a fill gap and a frequency mismatch (scheduled vs as needed), and that a completed steroid burst is not flagged.",
+  "patient": { "name": "Mateo Alvarez", "dob": "2018-05-22", "sex": "male" },
+  "reconcile": { "date": "2026-12-03", "setting": "Pediatric pulmonology follow-up visit" },
+  "scanned": [3]
+}

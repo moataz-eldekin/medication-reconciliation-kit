@@ -1,0 +1,7 @@
+{
+  "title": "New patient geriatric visit with polypharmacy",
+  "description": "Eugene Pellegrini, 82, a new geriatrics patient, with his own intake medicine list, a scanned pill bottle transcription, outside PCP records from 10 months ago and fill histories from two pharmacies; it tests duplicate therapy (two PPIs, two NSAIDs), a fill gap, a sulfa allergy conflict, a dose mismatch and an unclear dose.",
+  "patient": { "name": "Eugene Pellegrini", "dob": "1944-06-02", "sex": "male" },
+  "reconcile": { "date": "2026-10-28", "setting": "Geriatric new patient visit" },
+  "scanned": [2]
+}

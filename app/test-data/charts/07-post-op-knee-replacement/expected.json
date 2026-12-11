@@ -1,0 +1,30 @@
+{
+  "reconcile_date": "2026-11-23",
+  "allergies": ["latex"],
+  "medicines": [
+    { "name": "aspirin", "pages": [3, 4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "celecoxib", "pages": [4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "meloxicam", "pages": [1, 2, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "oxycodone", "pages": [3, 4, 5, 6], "current": "taking", "high_risk": true },
+    { "name": "acetaminophen", "pages": [3, 4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "senna-docusate", "pages": [4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "atorvastatin", "pages": [1, 2, 4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "lisinopril", "pages": [1, 2, 5], "current": "held", "high_risk": false },
+    { "name": "cefazolin", "pages": [3], "current": "completed", "high_risk": false },
+    { "name": "vitamins and supplements", "pages": [2, 6], "current": "taking", "high_risk": false }
+  ],
+  "discrepancies": [
+    { "kind": "duplicate", "medicines": ["celecoxib", "meloxicam"], "pages": [1, 2, 4, 5, 6], "note": "Two NSAIDs both active: celecoxib 200 mg daily started by the surgeon (p4) and filled 11/10/2026 (p5), and home meloxicam 15 mg daily from the PCP (p1), which the pre-op clinic said may resume after surgery (p2), refilled 11/14/2026 (p5) and taken every morning next to Celebrex on her list (p6)" },
+    { "kind": "frequency", "medicines": ["aspirin"], "pages": [3, 4, 5, 6], "note": "Surgeon: aspirin EC 81 mg BID every 12 hours for 35 days for clot prevention (p3, p4), filled as 70 tablets for 35 days (p5); her list says aspirin 81 mg 1 tablet once a day (p6)" },
+    { "kind": "dose", "medicines": ["oxycodone"], "pages": [4, 5, 6], "note": "Surgeon prescribed oxycodone 5 mg, 1 tab q4h PRN (p4), filled as 5 mg tablets on 11/10 and 11/17/2026 (p5); her list says oxycodone 10 mg every 4 hours if pain is bad (p6)" },
+    { "kind": "omission", "medicines": ["lisinopril"], "pages": [1, 2, 4, 5, 6], "note": "Home lisinopril 20 mg daily (p1) was held before surgery with restart left to the surgeon (p2); the discharge summary and discharge prescriptions never mention it (p3, p4), it is not on her list (p6), and the last fill was 08/20/2026 for 90 days (p5). BP 152/88 today (p7)" },
+    { "kind": "unclear", "medicines": ["vitamins and supplements"], "pages": [2, 6], "note": "Pre-op clinic: vitamins and supplements, names not known, unknown dose (p2); her list: vitamins and supplements with breakfast (p6); no source names a product or dose" }
+  ],
+  "no_flag": [
+    { "medicines": ["acetaminophen"], "why": "Tylenol 1000 mg three times a day on her list (p6) is acetaminophen 500 mg, 2 tabs po TID on the discharge prescriptions (p4) and fills (p5)" },
+    { "medicines": ["atorvastatin"], "why": "Atorvastatin 40 mg at bedtime on the PCP list, pre-op list, discharge prescriptions, fills and her list (p1, p2, p4, p5, p6)" },
+    { "medicines": ["cefazolin"], "why": "Cefazolin 2 g IV was given in the hospital only around surgery and completed the morning of 11/10/2026 (p3); it is not a home medicine and is correctly absent from every discharge and home list" }
+  ],
+  "excluded_pages": [],
+  "ignored_text_pages": []
+}

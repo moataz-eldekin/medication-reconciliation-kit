@@ -1,0 +1,29 @@
+{
+  "reconcile_date": "2026-12-08",
+  "allergies": ["penicillin"],
+  "medicines": [
+    { "name": "escitalopram", "pages": [1, 2, 3, 4, 5, 6], "current": "stopped", "high_risk": false },
+    { "name": "sertraline", "pages": [1, 2, 4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "bupropion", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "quetiapine", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "trazodone", "pages": [1, 2, 4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "hydroxyzine", "pages": [1, 2, 4, 6], "current": "taking", "high_risk": false },
+    { "name": "prazosin", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": false },
+    { "name": "levothyroxine", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": false }
+  ],
+  "discrepancies": [
+    { "kind": "stopped_but_taking", "medicines": ["escitalopram"], "pages": [1, 2, 5, 6], "note": "Escitalopram 20 mg STOPPED on 11/13/2026 during the inpatient stay and listed under STOP at discharge (p1, p2); auto refilled and picked up 11/24/2026 (p6) and on his 12/08/2026 list as Lexapro 20 mg every morning (p5)" },
+    { "kind": "duplicate", "medicines": ["escitalopram", "sertraline"], "pages": [4, 5, 6], "note": "Two SSRIs both active: escitalopram 20 mg daily and sertraline 100 mg daily on the PCP list printed 11/26/2026 (p4), on his own list as Lexapro 20 mg and Zoloft 100 mg (p5), and both filled in November (p6)" },
+    { "kind": "formulation", "medicines": ["bupropion"], "pages": [2, 3, 4, 5, 6], "note": "Discharge list continues bupropion XL 300 mg once daily as a home medicine (p2); the August psychiatry note has bupropion SR 150 mg BID (p3), as do the PCP list, his own list (Wellbutrin SR 150 mg 2 times a day) and the fills through 12/04/2026 (p4, p5, p6)" },
+    { "kind": "frequency", "medicines": ["trazodone"], "pages": [2, 4, 5, 6], "note": "Discharge list: trazodone 50 mg nightly at bedtime, scheduled (p2), also QHS on the PCP list and pharmacy directions (p4, p6); his own list: trazodone 50 mg at night only if he can't sleep (p5)" },
+    { "kind": "dose", "medicines": ["quetiapine"], "pages": [1, 2, 4, 5, 6], "note": "Quetiapine increased from 50 mg to 100 mg at bedtime on 11/17/2026 (p1, p2); his list says Seroquel 50 mg at bedtime (p5), the PCP list still has 50 mg (p4), and the pharmacy keeps filling 50 mg through 12/04/2026 while the 100 mg prescription was never filled (p6)" },
+    { "kind": "omission", "medicines": ["hydroxyzine"], "pages": [2, 4, 5, 6], "note": "Hydroxyzine HCl 25 mg q6h PRN anxiety started at discharge (p1, p2), on the PCP list (p4) and filled 11/20/2026 (p6); missing from his own medicine list (p5)" }
+  ],
+  "no_flag": [
+    { "medicines": ["levothyroxine"], "why": "Levothyroxine 75 mcg once daily before breakfast on every source: discharge list, August note, PCP list, his own list and fills (p1 to p6)" },
+    { "medicines": ["prazosin"], "why": "Prazosin 2 mg 1 cap po QHS on the discharge list (p2) is prazosin 2 mg at bedtime on the August note, PCP list, his own list and fills (p3 to p6)" },
+    { "medicines": ["sertraline"], "why": "Zoloft 100 mg once a day on his own list (p5) is sertraline 100 mg daily on the discharge list, PCP list and fills (p2, p4, p6); only the name differs (the overlap with escitalopram is flagged separately as a duplicate)" }
+  ],
+  "excluded_pages": [],
+  "ignored_text_pages": []
+}

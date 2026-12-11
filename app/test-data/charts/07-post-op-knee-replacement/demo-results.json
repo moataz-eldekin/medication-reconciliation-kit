@@ -1,0 +1,849 @@
+{
+ "chunks": {
+  "1de23cc5ed65e165": {
+   "pages": [
+    {
+     "page": 1,
+     "patient_name": "Patricia Lindqvist",
+     "dob": "1960-07-14",
+     "document_type": "Pre-operative Evaluation and Current Medication List",
+     "date_of_service": "2026-10-20",
+     "source_kind": "clinic_note",
+     "author": "Raymond Osei, MD",
+     "facility": "Lakeshore Internal Medicine"
+    },
+    {
+     "page": 2,
+     "patient_name": "Lindqvist, Patricia",
+     "dob": "1960-07-14",
+     "document_type": "Home Medication List and Pre-operative Instructions",
+     "date_of_service": "2026-10-27",
+     "source_kind": "form",
+     "author": "Dana Kowalczyk, NP",
+     "facility": "Summit Ridge Orthopedic Hospital"
+    }
+   ],
+   "medicines": [
+    {
+     "page": 1,
+     "name": "Lisinopril",
+     "generic": "lisinopril",
+     "strength": "20 mg",
+     "amount": "1 tab",
+     "frequency": "daily",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": "R. Osei, MD",
+     "reason": "Hypertension",
+     "quote": "Lisinopril | 20 mg tab | 1 tab po daily | Hypertension"
+    },
+    {
+     "page": 1,
+     "name": "Atorvastatin",
+     "generic": "atorvastatin",
+     "strength": "40 mg",
+     "amount": "1 tab",
+     "frequency": "daily at bedtime",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": "R. Osei, MD",
+     "reason": "Hyperlipidemia",
+     "quote": "Atorvastatin | 40 mg tab | 1 tab po daily at bedtime | Hyperlipidemia"
+    },
+    {
+     "page": 1,
+     "name": "Meloxicam",
+     "generic": "meloxicam",
+     "strength": "15 mg",
+     "amount": "1 tab",
+     "frequency": "daily with food",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": "R. Osei, MD",
+     "reason": "Knee osteoarthritis pain",
+     "quote": "Meloxicam | 15 mg tab | 1 tab po daily with food | Knee osteoarthritis pain"
+    },
+    {
+     "page": 2,
+     "name": "Lisinopril",
+     "generic": "lisinopril",
+     "strength": "20 mg",
+     "amount": "1 tab",
+     "frequency": "daily",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "held",
+     "date": "2026-11-08",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": "HOLD on 11/08 and the morning of 11/09",
+     "quote": "1 tab po daily | 2026-11-07 AM. HOLD on 11/08 and the morning of 11/09"
+    },
+    {
+     "page": 2,
+     "name": "Atorvastatin",
+     "generic": "atorvastatin",
+     "strength": "40 mg",
+     "amount": null,
+     "frequency": "QHS",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "Atorvastatin 40 mg tab | 1 tab po QHS | Take as usual"
+    },
+    {
+     "page": 2,
+     "name": "Meloxicam",
+     "generic": "meloxicam",
+     "strength": "15 mg",
+     "amount": "1 tab",
+     "frequency": "daily with food",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "stopped",
+     "date": "2026-11-01",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": "STOP 7 days before surgery",
+     "quote": "2026-11-01. STOP 7 days before surgery"
+    },
+    {
+     "page": 2,
+     "name": "Vitamins and supplements, names not known",
+     "generic": null,
+     "strength": null,
+     "amount": null,
+     "frequency": "every morning",
+     "route": null,
+     "prn": false,
+     "stated_as": "reported",
+     "status": "stopped",
+     "date": "2026-11-01",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": "STOP 7 days before surgery",
+     "quote": "Unknown dose, every morning | 2026-11-01. STOP 7 days before surgery"
+    }
+   ],
+   "allergies": [
+    {
+     "page": 1,
+     "substance": "Latex",
+     "reaction": "contact rash",
+     "quote": "Allergies: Latex (contact rash). No known drug allergies."
+    },
+    {
+     "page": 2,
+     "substance": "Latex",
+     "reaction": "rash",
+     "quote": "Allergies: Latex (rash). No known drug allergies."
+    }
+   ]
+  },
+  "d3bc63a5b2719ec3": {
+   "pages": [
+    {
+     "page": 3,
+     "patient_name": "Patricia Lindqvist",
+     "dob": "1960-07-14",
+     "document_type": "Discharge Summary",
+     "date_of_service": "2026-11-10",
+     "source_kind": "discharge",
+     "author": "Melissa Ruiz, PA-C, for Gregory Thalberg, MD",
+     "facility": "Summit Ridge Orthopedic Hospital"
+    },
+    {
+     "page": 4,
+     "patient_name": "Patricia Lindqvist",
+     "dob": "1960-07-14",
+     "document_type": "Discharge Prescriptions and Medicine Instructions",
+     "date_of_service": "2026-11-10",
+     "source_kind": "discharge",
+     "author": "Gregory Thalberg, MD",
+     "facility": "Summit Ridge Orthopedic Hospital"
+    },
+    {
+     "page": 5,
+     "patient_name": "LINDQVIST, PATRICIA",
+     "dob": "1960-07-14",
+     "document_type": "Prescription Fill History",
+     "date_of_service": "2026-11-22",
+     "source_kind": "pharmacy_fills",
+     "author": "H. Lindgren, PharmD",
+     "facility": "Birchwood Pharmacy"
+    }
+   ],
+   "medicines": [
+    {
+     "page": 3,
+     "name": "cefazolin",
+     "generic": "cefazolin",
+     "strength": "2 g",
+     "amount": "2 g",
+     "frequency": "every 8 hours",
+     "route": "IV",
+     "prn": false,
+     "stated_as": "given",
+     "status": "completed",
+     "date": "2026-11-10",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "cefazolin 2 g IV within 60 minutes before incision and 2 g IV every 8 hours"
+    },
+    {
+     "page": 3,
+     "name": "acetaminophen",
+     "generic": "acetaminophen",
+     "strength": null,
+     "amount": null,
+     "frequency": "scheduled",
+     "route": null,
+     "prn": false,
+     "stated_as": "given",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "Pain was controlled with scheduled acetaminophen"
+    },
+    {
+     "page": 3,
+     "name": "oxycodone",
+     "generic": "oxycodone",
+     "strength": null,
+     "amount": null,
+     "frequency": null,
+     "route": "oral",
+     "prn": true,
+     "stated_as": "given",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "oral oxycodone as needed, using 2 to 3 doses a day"
+    },
+    {
+     "page": 3,
+     "name": "aspirin",
+     "generic": "aspirin",
+     "strength": "81 mg",
+     "amount": null,
+     "frequency": "twice daily",
+     "route": null,
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "started",
+     "date": "2026-11-09",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": "Clot prevention",
+     "quote": "Clot prevention with aspirin 81 mg twice daily, started the evening of surgery"
+    },
+    {
+     "page": 4,
+     "name": "Aspirin EC",
+     "generic": "aspirin",
+     "strength": "81 mg",
+     "amount": "1 tab",
+     "frequency": "BID",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "started",
+     "date": "2026-11-10",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": "Gregory Thalberg, MD",
+     "reason": "for blood clot prevention",
+     "quote": "Aspirin EC 81 mg tablet | 81 mg | 1 tab po BID, every 12 hours, for blood clot prevention"
+    },
+    {
+     "page": 4,
+     "name": "Celecoxib",
+     "generic": "celecoxib",
+     "strength": "200 mg",
+     "amount": "1 cap",
+     "frequency": "daily",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "started",
+     "date": "2026-11-10",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": "Gregory Thalberg, MD",
+     "reason": null,
+     "quote": "Celecoxib 200 mg capsule | 200 mg | 1 cap po daily with food | 30 days"
+    },
+    {
+     "page": 4,
+     "name": "Oxycodone",
+     "generic": "oxycodone",
+     "strength": "5 mg",
+     "amount": "1 tab",
+     "frequency": "q4h",
+     "route": "po",
+     "prn": true,
+     "stated_as": "prescribed",
+     "status": "started",
+     "date": "2026-11-10",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": "Gregory Thalberg, MD",
+     "reason": null,
+     "quote": "Oxycodone 5 mg tablet (immediate release) | 5 mg | 1 tab po q4h PRN severe pain"
+    },
+    {
+     "page": 4,
+     "name": "Acetaminophen",
+     "generic": "acetaminophen",
+     "strength": "500 mg",
+     "amount": "2 tabs",
+     "frequency": "TID",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "started",
+     "date": "2026-11-10",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": "Gregory Thalberg, MD",
+     "reason": null,
+     "quote": "Acetaminophen 500 mg tablet | 1,000 mg | 2 tabs po TID, scheduled. Max 3,000 mg a day from all sources"
+    },
+    {
+     "page": 4,
+     "name": "Senna-docusate",
+     "generic": "senna-docusate",
+     "strength": "8.6-50 mg",
+     "amount": "2 tabs",
+     "frequency": "QHS",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "started",
+     "date": "2026-11-10",
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": "Gregory Thalberg, MD",
+     "reason": "while taking oxycodone",
+     "quote": "Senna-docusate 8.6-50 mg tablet | 2 tabs | po QHS while taking oxycodone. Hold for loose stools"
+    },
+    {
+     "page": 4,
+     "name": "Atorvastatin",
+     "generic": "atorvastatin",
+     "strength": "40 mg",
+     "amount": "1 tab",
+     "frequency": "QHS",
+     "route": "po",
+     "prn": false,
+     "stated_as": "prescribed",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "CONTINUE home medicine: Atorvastatin 40 mg tablet, 1 tab po QHS."
+    },
+    {
+     "page": 5,
+     "name": "LISINOPRIL",
+     "generic": "lisinopril",
+     "strength": "20 mg",
+     "amount": null,
+     "frequency": "twice daily",
+     "route": null,
+     "prn": false,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-08-20",
+     "days_supply": 90,
+     "quantity": "90",
+     "prescriber": "Osei, R",
+     "reason": null,
+     "quote": "08/20/2026 | LISINOPRIL 20 MG TABLET | 90 | 90 | Osei, R"
+    },
+    {
+     "page": 5,
+     "name": "MELOXICAM",
+     "generic": "meloxicam",
+     "strength": "15 mg",
+     "amount": null,
+     "frequency": "daily with food",
+     "route": null,
+     "prn": false,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-09-12",
+     "days_supply": 30,
+     "quantity": "30",
+     "prescriber": "Osei, R",
+     "reason": null,
+     "quote": "09/12/2026 | MELOXICAM 15 MG TABLET | 30 | 30 | Osei, R"
+    },
+    {
+     "page": 5,
+     "name": "ATORVASTATIN",
+     "generic": "atorvastatin",
+     "strength": "40 mg",
+     "amount": null,
+     "frequency": "at bedtime",
+     "route": null,
+     "prn": false,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-10-02",
+     "days_supply": 90,
+     "quantity": "90",
+     "prescriber": "Osei, R",
+     "reason": null,
+     "quote": "10/02/2026 | ATORVASTATIN 40 MG TABLET | 90 | 90 | Osei, R"
+    },
+    {
+     "page": 5,
+     "name": "MELOXICAM",
+     "generic": "meloxicam",
+     "strength": "15 mg",
+     "amount": null,
+     "frequency": "daily with food",
+     "route": null,
+     "prn": false,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-10-13",
+     "days_supply": 30,
+     "quantity": "30",
+     "prescriber": "Osei, R",
+     "reason": null,
+     "quote": "10/13/2026 | MELOXICAM 15 MG TABLET | 30 | 30 | Osei, R"
+    },
+    {
+     "page": 5,
+     "name": "ASPIRIN EC",
+     "generic": "aspirin",
+     "strength": "81 mg",
+     "amount": "1 tablet",
+     "frequency": "twice daily",
+     "route": "by mouth",
+     "prn": false,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-11-10",
+     "days_supply": 35,
+     "quantity": "70",
+     "prescriber": "Thalberg, G",
+     "reason": null,
+     "quote": "11/10/2026 | ASPIRIN EC 81 MG TABLET | 70 | 35 | Thalberg, G"
+    },
+    {
+     "page": 5,
+     "name": "CELECOXIB",
+     "generic": "celecoxib",
+     "strength": "200 mg",
+     "amount": "1 capsule",
+     "frequency": "daily with food",
+     "route": "by mouth",
+     "prn": false,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-11-10",
+     "days_supply": 30,
+     "quantity": "30",
+     "prescriber": "Thalberg, G",
+     "reason": null,
+     "quote": "11/10/2026 | CELECOXIB 200 MG CAPSULE | 30 | 30 | Thalberg, G"
+    },
+    {
+     "page": 5,
+     "name": "OXYCODONE HCL",
+     "generic": "oxycodone",
+     "strength": "5 mg",
+     "amount": "1 tablet",
+     "frequency": "every 4 hours as needed",
+     "route": "by mouth",
+     "prn": true,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-11-10",
+     "days_supply": 5,
+     "quantity": "30",
+     "prescriber": "Thalberg, G",
+     "reason": null,
+     "quote": "11/10/2026 | OXYCODONE HCL 5 MG TABLET (C-II) | 30 | 5 | Thalberg, G"
+    },
+    {
+     "page": 5,
+     "name": "ACETAMINOPHEN",
+     "generic": "acetaminophen",
+     "strength": "500 mg",
+     "amount": "2 tablets",
+     "frequency": "three times daily",
+     "route": "by mouth",
+     "prn": false,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-11-10",
+     "days_supply": 30,
+     "quantity": "180",
+     "prescriber": "Thalberg, G",
+     "reason": null,
+     "quote": "11/10/2026 | ACETAMINOPHEN 500 MG TABLET | 180 | 30 | Thalberg, G"
+    },
+    {
+     "page": 5,
+     "name": "SENNA-DOCUSATE",
+     "generic": "senna-docusate",
+     "strength": "8.6-50 mg",
+     "amount": "2 tablets",
+     "frequency": "at bedtime",
+     "route": "by mouth",
+     "prn": false,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-11-10",
+     "days_supply": 30,
+     "quantity": "60",
+     "prescriber": "Thalberg, G",
+     "reason": null,
+     "quote": "11/10/2026 | SENNA-DOCUSATE 8.6-50 MG TABLET | 60 | 30 | Thalberg, G"
+    },
+    {
+     "page": 5,
+     "name": "MELOXICAM",
+     "generic": "meloxicam",
+     "strength": "15 mg",
+     "amount": null,
+     "frequency": "daily with food",
+     "route": null,
+     "prn": false,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-11-14",
+     "days_supply": 30,
+     "quantity": "30",
+     "prescriber": "Osei, R",
+     "reason": null,
+     "quote": "11/14/2026 | MELOXICAM 15 MG TABLET | 30 | 30 | Osei, R"
+    },
+    {
+     "page": 5,
+     "name": "OXYCODONE HCL",
+     "generic": "oxycodone",
+     "strength": "5 mg",
+     "amount": "1 tablet",
+     "frequency": "every 4 hours as needed",
+     "route": "by mouth",
+     "prn": true,
+     "stated_as": "filled",
+     "status": "taking",
+     "date": "2026-11-17",
+     "days_supply": 5,
+     "quantity": "20",
+     "prescriber": "Thalberg, G",
+     "reason": null,
+     "quote": "11/17/2026 | OXYCODONE HCL 5 MG TABLET (C-II) | 20 | 5 | Thalberg, G"
+    }
+   ],
+   "allergies": [
+    {
+     "page": 4,
+     "substance": "Latex",
+     "reaction": null,
+     "quote": "Allergies: Latex"
+    }
+   ]
+  },
+  "0e125c688eb43461": {
+   "pages": [
+    {
+     "page": 6,
+     "patient_name": "Patricia Lindqvist",
+     "dob": "1960-07-14",
+     "document_type": "Patient Medication List",
+     "date_of_service": "2026-11-22",
+     "source_kind": "patient_list",
+     "author": null,
+     "facility": "Birchwood Pharmacy"
+    },
+    {
+     "page": 7,
+     "patient_name": "Patricia Lindqvist",
+     "dob": "1960-07-14",
+     "document_type": "Post-operative visit intake",
+     "date_of_service": "2026-11-23",
+     "source_kind": "specialist_note",
+     "author": "Brianna Fox, MA",
+     "facility": "Summit Ridge Orthopedic Hospital: Orthopedic Clinic"
+    }
+   ],
+   "medicines": [
+    {
+     "page": 6,
+     "name": "Aspirin",
+     "generic": "aspirin",
+     "strength": "81mg",
+     "amount": "1 tablet",
+     "frequency": "once a day",
+     "route": null,
+     "prn": false,
+     "stated_as": "reported",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": "blood clots, until Dec 14",
+     "quote": "Aspirin 81mg ................... 1 tablet once a day"
+    },
+    {
+     "page": 6,
+     "name": "Celebrex",
+     "generic": "celecoxib",
+     "strength": "200 mg",
+     "amount": "1 capsule",
+     "frequency": "morning",
+     "route": null,
+     "prn": false,
+     "stated_as": "reported",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "Celebrex 200 mg ................. 1 capsule"
+    },
+    {
+     "page": 6,
+     "name": "Meloxicam",
+     "generic": "meloxicam",
+     "strength": "15 mg",
+     "amount": "1 tablet",
+     "frequency": "morning",
+     "route": null,
+     "prn": false,
+     "stated_as": "reported",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "Meloxicam 15 mg ................. 1 tablet"
+    },
+    {
+     "page": 6,
+     "name": "Vitamins and supplements",
+     "generic": null,
+     "strength": null,
+     "amount": null,
+     "frequency": "morning",
+     "route": null,
+     "prn": false,
+     "stated_as": "reported",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "Vitamins and supplements ........ with breakfast"
+    },
+    {
+     "page": 6,
+     "name": "Tylenol",
+     "generic": "acetaminophen",
+     "strength": "1000 mg",
+     "amount": null,
+     "frequency": "three times a day",
+     "route": null,
+     "prn": false,
+     "stated_as": "reported",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "THREE TIMES A DAY (8 am, 2 pm, 8 pm)\nTylenol 1000 mg"
+    },
+    {
+     "page": 6,
+     "name": "Oxycodone",
+     "generic": "oxycodone",
+     "strength": "10 mg",
+     "amount": null,
+     "frequency": "every 4 hours if pain is bad",
+     "route": null,
+     "prn": true,
+     "stated_as": "reported",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "Oxycodone 10 mg ................. every 4 hours if pain is bad"
+    },
+    {
+     "page": 6,
+     "name": "Atorvastatin",
+     "generic": "atorvastatin",
+     "strength": "40 mg",
+     "amount": "1 tablet",
+     "frequency": "at bedtime",
+     "route": null,
+     "prn": false,
+     "stated_as": "reported",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "Atorvastatin 40 mg .............. 1 tablet"
+    },
+    {
+     "page": 6,
+     "name": "Senna-docusate",
+     "generic": "senna-docusate",
+     "strength": null,
+     "amount": "2 tablets",
+     "frequency": "at bedtime",
+     "route": null,
+     "prn": false,
+     "stated_as": "reported",
+     "status": "taking",
+     "date": null,
+     "days_supply": null,
+     "quantity": null,
+     "prescriber": null,
+     "reason": null,
+     "quote": "Senna-docusate .................. 2 tablets"
+    }
+   ],
+   "allergies": [
+    {
+     "page": 6,
+     "substance": "latex",
+     "reaction": null,
+     "quote": "Allergic to: latex"
+    }
+   ]
+  }
+ },
+ "notes": {
+  "4bb0f87dda9ea6e4": {
+   "notes": [
+    {
+     "flag": "D1",
+     "sentences": [
+      {
+       "text": "The discharge summary on November 10, 2026 prescribed oxycodone 5 mg, 1 tab by mouth every 4 hours as needed for severe pain, and the pharmacy filled 5 mg tablets on November 10 and November 17, 2026. The patient's list on November 22, 2026 says oxycodone 10 mg every 4 hours if pain is bad.",
+       "mentions": [
+        "M14",
+        "M24",
+        "M28",
+        "M34"
+       ]
+      }
+     ],
+     "ask": "Are you taking one 5 mg tablet or two 5 mg tablets (10 mg) of oxycodone every 4 hours?"
+    },
+    {
+     "flag": "D2",
+     "sentences": [
+      {
+       "text": "The patient's list on November 22, 2026 reports taking both meloxicam 15 mg and celecoxib 200 mg. Meloxicam 15 mg was prescribed for knee osteoarthritis pain on October 20, 2026, stopped 7 days before surgery on November 1, 2026, but refilled on November 14, 2026. Celecoxib 200 mg was started on the discharge summary November 10, 2026.",
+       "mentions": [
+        "M3",
+        "M6",
+        "M13",
+        "M27",
+        "M30",
+        "M31"
+       ]
+      }
+     ],
+     "ask": "Are you still taking meloxicam, or did you switch to celecoxib after surgery?"
+    },
+    {
+     "flag": "D3",
+     "sentences": [
+      {
+       "text": "Lisinopril 20 mg daily for hypertension was held on November 8, 2026 per the home medication list, with instructions to hold on 11/08 and the morning of 11/09. The pharmacy fill history shows lisinopril 20 mg filled on August 20, 2026 with a 90-day supply.",
+       "mentions": [
+        "M1",
+        "M4",
+        "M18"
+       ]
+      }
+     ],
+     "ask": "Have you restarted your lisinopril 20 mg since surgery, or are you still holding it?"
+    },
+    {
+     "flag": "D4",
+     "sentences": [
+      {
+       "text": "Vitamins and supplements were stopped 7 days before surgery on November 1, 2026 with unknown names and unknown dose, and the patient's list on November 22, 2026 says vitamins and supplements with breakfast but gives no dose or names.",
+       "mentions": [
+        "M7",
+        "M32"
+       ]
+      }
+     ],
+     "ask": "Which vitamins and supplements are you taking now, and what dose is each one?"
+    },
+    {
+     "flag": "D5",
+     "sentences": [
+      {
+       "text": "The discharge summary on November 10, 2026 started aspirin EC 81 mg, 1 tab twice daily for blood clot prevention, and the pharmacy filled 81 mg twice daily on November 10, 2026. The patient's list on November 22, 2026 says aspirin 81 mg, 1 tablet once a day for blood clots, until December 14.",
+       "mentions": [
+        "M12",
+        "M22",
+        "M29"
+       ]
+      }
+     ],
+     "ask": "Are you taking aspirin 81 mg once a day or twice a day as the discharge instructions said?"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "reconcile_date": "2026-11-19",
+  "allergies": ["penicillin"],
+  "medicines": [
+    {"name": "furosemide", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": false},
+    {"name": "metoprolol", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": false},
+    {"name": "spironolactone", "pages": [1, 2, 4], "current": "taking", "high_risk": false},
+    {"name": "lisinopril", "pages": [1, 2, 3, 4, 5, 6], "current": "stopped", "high_risk": false},
+    {"name": "empagliflozin", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": false},
+    {"name": "atorvastatin", "pages": [1, 2, 3, 4, 5, 6], "current": "taking", "high_risk": false},
+    {"name": "aspirin", "pages": [1, 2, 3, 5, 6], "current": "taking", "high_risk": false}
+  ],
+  "discrepancies": [
+    {"kind": ["dose", "frequency"], "medicines": ["furosemide"], "pages": [1, 2, 5, 6], "note": "Discharge list and summary: furosemide 40 mg po BID (p1, p2); his bottles give 1 x 20 mg water pill a day (p5) and he reports Lasix 20 mg every morning (p6)"},
+    {"kind": ["formulation", "dose", "frequency"], "medicines": ["metoprolol"], "pages": [1, 2, 5, 6], "note": "Discharge changed metoprolol tartrate 25 mg BID to metoprolol succinate ER 50 mg daily (p1, p2); he still takes metoprolol tartrate 25 mg BID from his bottle (p5, p6)"},
+    {"kind": "stopped_but_taking", "medicines": ["lisinopril"], "pages": [1, 2, 4, 5, 6], "note": "Lisinopril 20 mg STOPPED at discharge on 11/12/2026 for AKI (p1, p2); auto-refilled 11/15/2026 (p4) and in his bottles, taken every morning (p5, p6)"},
+    {"kind": "omission", "medicines": ["spironolactone"], "pages": [1, 2, 4, 5, 6], "note": "Spironolactone 25 mg daily started at discharge (p1, p2); not in his bottles or his reported list (p5, p6); the eRx was never filled (p4)"},
+    {"kind": "duplicate", "medicines": ["furosemide"], "pages": [4, 5], "note": "Two furosemide bottles, brand LASIX 20 MG filled 08/07/2026 and generic FUROSEMIDE 20 MG filled 10/09/2026, both in use (p5); both fills on the pharmacy history (p4)"}
+  ],
+  "no_flag": [
+    {"medicines": ["empagliflozin"], "why": "Jardiance 10 mg daily on the PCP note, fill history, bottle and intake (p3 to p6) is empagliflozin 10 mg daily on the discharge list (p1)"},
+    {"medicines": ["atorvastatin"], "why": "Atorvastatin 40 mg once daily on every source (p1 to p6)"},
+    {"medicines": ["aspirin"], "why": "Aspirin 81 mg daily on the discharge list (p1) and on the bottles and intake (p5, p6); it is OTC so it is not on the fill history"}
+  ],
+  "excluded_pages": [],
+  "ignored_text_pages": []
+}

@@ -1,0 +1,1321 @@
+{
+ "_about": "Sample rules for the demo, not a drug database. Medicines by generic name: other names the records use (brands), the group used for duplicate checks, high-risk and over-the-counter marks. Add what your clinic sees.",
+ "fillGapDays": 30,
+ "historyDays": 400,
+ "duplicateGroups": {
+  "ppi": "proton pump inhibitors",
+  "nsaid": "NSAIDs",
+  "ssri": "SSRIs",
+  "snri": "SNRIs",
+  "anticoagulant": "anticoagulants",
+  "statin": "statins",
+  "beta_blocker": "beta blockers",
+  "ace_inhibitor": "ACE inhibitors",
+  "arb": "ARBs",
+  "benzodiazepine": "benzodiazepines",
+  "sulfonylurea": "sulfonylureas",
+  "basal_insulin": "long-acting insulins",
+  "glp1": "GLP-1 medicines",
+  "sglt2": "SGLT2 inhibitors",
+  "dpp4": "DPP-4 inhibitors",
+  "loop_diuretic": "loop diuretics",
+  "antipsychotic": "antipsychotics",
+  "corticosteroid": "oral steroids",
+  "ccb_dhp": "calcium channel blockers",
+  "ccb_nondhp": "calcium channel blockers",
+  "opioid": "opioids",
+  "mra": "aldosterone blockers"
+ },
+ "_duplicateTogether": "Groups that count as one class when two of them are active together.",
+ "duplicateTogether": [
+  [
+   "ace_inhibitor",
+   "arb"
+  ],
+  [
+   "ace_inhibitor",
+   "arni"
+  ],
+  [
+   "arb",
+   "arni"
+  ],
+  [
+   "ssri",
+   "snri"
+  ]
+ ],
+ "_notDuplicate": "Pairs that are often taken together on purpose and are not flagged.",
+ "notDuplicate": [
+  [
+   "aspirin",
+   "clopidogrel"
+  ],
+  [
+   "insulin glargine",
+   "insulin lispro"
+  ],
+  [
+   "insulin glargine",
+   "insulin aspart"
+  ]
+ ],
+ "_lowDoseExempt": "A medicine below this dose is not counted in its group for duplicates (low-dose aspirin with an NSAID).",
+ "lowDoseExempt": {
+  "aspirin": {
+   "belowMg": 325
+  }
+ },
+ "allergyGroups": {
+  "penicillin": {
+   "words": [
+    "penicillin",
+    "pcn",
+    "amoxicillin",
+    "ampicillin",
+    "augmentin",
+    "amoxil",
+    "dicloxacillin",
+    "nafcillin"
+   ],
+   "medicines": [
+    "amoxicillin",
+    "amoxicillin-clavulanate"
+   ]
+  },
+  "sulfa": {
+   "words": [
+    "sulfa",
+    "sulfonamide",
+    "sulfamethoxazole",
+    "bactrim",
+    "septra"
+   ],
+   "medicines": [
+    "sulfamethoxazole-trimethoprim",
+    "sulfasalazine"
+   ]
+  },
+  "nsaid": {
+   "words": [
+    "nsaid",
+    "ibuprofen",
+    "naproxen",
+    "motrin",
+    "advil",
+    "aleve",
+    "meloxicam",
+    "celecoxib"
+   ],
+   "medicines": [
+    "ibuprofen",
+    "naproxen",
+    "meloxicam",
+    "celecoxib",
+    "diclofenac",
+    "ketorolac"
+   ]
+  },
+  "aspirin": {
+   "words": [
+    "aspirin",
+    "asa"
+   ],
+   "medicines": [
+    "aspirin"
+   ]
+  },
+  "codeine": {
+   "words": [
+    "codeine",
+    "morphine"
+   ],
+   "medicines": [
+    "morphine"
+   ]
+  },
+  "ace_inhibitor": {
+   "words": [
+    "ace inhibitor",
+    "lisinopril",
+    "enalapril",
+    "ramipril",
+    "benazepril"
+   ],
+   "medicines": [
+    "lisinopril",
+    "enalapril",
+    "ramipril",
+    "benazepril"
+   ]
+  },
+  "statin": {
+   "words": [
+    "statin",
+    "atorvastatin",
+    "simvastatin",
+    "rosuvastatin",
+    "pravastatin"
+   ],
+   "medicines": [
+    "atorvastatin",
+    "simvastatin",
+    "rosuvastatin",
+    "pravastatin"
+   ]
+  },
+  "fluoroquinolone": {
+   "words": [
+    "fluoroquinolone",
+    "ciprofloxacin",
+    "levofloxacin",
+    "cipro"
+   ],
+   "medicines": [
+    "ciprofloxacin",
+    "levofloxacin"
+   ]
+  },
+  "cephalosporin": {
+   "words": [
+    "cephalosporin",
+    "cephalexin",
+    "keflex",
+    "cefdinir",
+    "cefazolin"
+   ],
+   "medicines": [
+    "cephalexin",
+    "cefdinir",
+    "cefazolin"
+   ]
+  },
+  "macrolide": {
+   "words": [
+    "macrolide",
+    "azithromycin",
+    "erythromycin",
+    "clarithromycin"
+   ],
+   "medicines": [
+    "azithromycin"
+   ]
+  }
+ },
+ "medicines": {
+  "acetaminophen": {
+   "group": "analgesic",
+   "brands": [
+    "tylenol",
+    "paracetamol",
+    "apap"
+   ],
+   "otc": true
+  },
+  "albuterol": {
+   "group": "saba",
+   "brands": [
+    "proair",
+    "ventolin",
+    "proventil",
+    "salbutamol"
+   ]
+  },
+  "allopurinol": {
+   "group": "xanthine_oxidase",
+   "brands": [
+    "zyloprim"
+   ]
+  },
+  "alprazolam": {
+   "group": "benzodiazepine",
+   "brands": [
+    "xanax"
+   ]
+  },
+  "lorazepam": {
+   "group": "benzodiazepine",
+   "brands": [
+    "ativan"
+   ]
+  },
+  "clonazepam": {
+   "group": "benzodiazepine",
+   "brands": [
+    "klonopin"
+   ]
+  },
+  "diazepam": {
+   "group": "benzodiazepine",
+   "brands": [
+    "valium"
+   ]
+  },
+  "amiodarone": {
+   "group": "antiarrhythmic",
+   "brands": [
+    "pacerone"
+   ],
+   "highRisk": true
+  },
+  "amlodipine": {
+   "group": "ccb_dhp",
+   "brands": [
+    "norvasc"
+   ]
+  },
+  "amoxicillin": {
+   "group": "penicillin_abx",
+   "brands": [
+    "amoxil"
+   ]
+  },
+  "amoxicillin-clavulanate": {
+   "group": "penicillin_abx",
+   "brands": [
+    "augmentin"
+   ]
+  },
+  "cefazolin": {
+   "group": "cephalosporin",
+   "brands": [
+    "ancef"
+   ]
+  },
+  "cefdinir": {
+   "group": "cephalosporin",
+   "brands": [
+    "omnicef"
+   ]
+  },
+  "cephalexin": {
+   "group": "cephalosporin",
+   "brands": [
+    "keflex"
+   ]
+  },
+  "apixaban": {
+   "group": "anticoagulant",
+   "brands": [
+    "eliquis"
+   ],
+   "highRisk": true
+  },
+  "rivaroxaban": {
+   "group": "anticoagulant",
+   "brands": [
+    "xarelto"
+   ],
+   "highRisk": true
+  },
+  "dabigatran": {
+   "group": "anticoagulant",
+   "brands": [
+    "pradaxa"
+   ],
+   "highRisk": true
+  },
+  "warfarin": {
+   "group": "anticoagulant",
+   "brands": [
+    "coumadin",
+    "jantoven"
+   ],
+   "highRisk": true
+  },
+  "enoxaparin": {
+   "group": "anticoagulant",
+   "brands": [
+    "lovenox"
+   ],
+   "highRisk": true
+  },
+  "heparin": {
+   "group": "anticoagulant",
+   "highRisk": true
+  },
+  "aripiprazole": {
+   "group": "antipsychotic",
+   "brands": [
+    "abilify"
+   ]
+  },
+  "quetiapine": {
+   "group": "antipsychotic",
+   "brands": [
+    "seroquel"
+   ]
+  },
+  "olanzapine": {
+   "group": "antipsychotic",
+   "brands": [
+    "zyprexa"
+   ]
+  },
+  "risperidone": {
+   "group": "antipsychotic",
+   "brands": [
+    "risperdal"
+   ]
+  },
+  "aspirin": {
+   "group": "antiplatelet",
+   "brands": [
+    "asa",
+    "ecotrin",
+    "bayer"
+   ],
+   "otc": true
+  },
+  "clopidogrel": {
+   "group": "antiplatelet",
+   "brands": [
+    "plavix"
+   ]
+  },
+  "atenolol": {
+   "group": "beta_blocker",
+   "brands": [
+    "tenormin"
+   ]
+  },
+  "carvedilol": {
+   "group": "beta_blocker",
+   "brands": [
+    "coreg"
+   ]
+  },
+  "metoprolol": {
+   "group": "beta_blocker",
+   "brands": [
+    "lopressor",
+    "toprol",
+    "toprol-xl"
+   ]
+  },
+  "propranolol": {
+   "group": "beta_blocker",
+   "brands": [
+    "inderal"
+   ]
+  },
+  "atorvastatin": {
+   "group": "statin",
+   "brands": [
+    "lipitor"
+   ]
+  },
+  "rosuvastatin": {
+   "group": "statin",
+   "brands": [
+    "crestor"
+   ]
+  },
+  "simvastatin": {
+   "group": "statin",
+   "brands": [
+    "zocor"
+   ]
+  },
+  "pravastatin": {
+   "group": "statin",
+   "brands": [
+    "pravachol"
+   ]
+  },
+  "azithromycin": {
+   "group": "macrolide",
+   "brands": [
+    "zithromax",
+    "z-pak"
+   ]
+  },
+  "budesonide-formoterol": {
+   "group": "ics_laba",
+   "brands": [
+    "symbicort"
+   ]
+  },
+  "fluticasone-salmeterol": {
+   "group": "ics_laba",
+   "brands": [
+    "advair",
+    "wixela"
+   ]
+  },
+  "fluticasone": {
+   "group": "ics",
+   "brands": [
+    "flovent",
+    "flonase"
+   ]
+  },
+  "bupropion": {
+   "group": "antidepressant_other",
+   "brands": [
+    "wellbutrin",
+    "wellbutrin sr",
+    "wellbutrin xl"
+   ]
+  },
+  "buspirone": {
+   "group": "anxiolytic",
+   "brands": [
+    "buspar"
+   ]
+  },
+  "calcium-vitamin d": {
+   "group": "supplement",
+   "brands": [
+    "caltrate",
+    "os-cal",
+    "citracal"
+   ],
+   "otc": true
+  },
+  "vitamin d": {
+   "group": "supplement",
+   "brands": [
+    "cholecalciferol",
+    "vitamin d3",
+    "ergocalciferol"
+   ],
+   "otc": true
+  },
+  "multivitamin": {
+   "group": "supplement",
+   "brands": [
+    "centrum"
+   ],
+   "otc": true
+  },
+  "celecoxib": {
+   "group": "nsaid",
+   "brands": [
+    "celebrex"
+   ]
+  },
+  "ibuprofen": {
+   "group": "nsaid",
+   "brands": [
+    "advil",
+    "motrin"
+   ],
+   "otc": true
+  },
+  "naproxen": {
+   "group": "nsaid",
+   "brands": [
+    "aleve",
+    "naprosyn"
+   ],
+   "otc": true
+  },
+  "meloxicam": {
+   "group": "nsaid",
+   "brands": [
+    "mobic"
+   ]
+  },
+  "diclofenac": {
+   "group": "nsaid",
+   "brands": [
+    "voltaren"
+   ]
+  },
+  "ketorolac": {
+   "group": "nsaid",
+   "brands": [
+    "toradol"
+   ]
+  },
+  "cetirizine": {
+   "group": "antihistamine",
+   "brands": [
+    "zyrtec"
+   ],
+   "otc": true
+  },
+  "loratadine": {
+   "group": "antihistamine",
+   "brands": [
+    "claritin"
+   ],
+   "otc": true
+  },
+  "hydroxyzine": {
+   "group": "antihistamine_sedating",
+   "brands": [
+    "atarax",
+    "vistaril"
+   ]
+  },
+  "diphenhydramine": {
+   "group": "antihistamine_sedating",
+   "brands": [
+    "benadryl"
+   ],
+   "otc": true
+  },
+  "citalopram": {
+   "group": "ssri",
+   "brands": [
+    "celexa"
+   ]
+  },
+  "escitalopram": {
+   "group": "ssri",
+   "brands": [
+    "lexapro"
+   ]
+  },
+  "fluoxetine": {
+   "group": "ssri",
+   "brands": [
+    "prozac"
+   ]
+  },
+  "sertraline": {
+   "group": "ssri",
+   "brands": [
+    "zoloft"
+   ]
+  },
+  "paroxetine": {
+   "group": "ssri",
+   "brands": [
+    "paxil"
+   ]
+  },
+  "duloxetine": {
+   "group": "snri",
+   "brands": [
+    "cymbalta"
+   ]
+  },
+  "venlafaxine": {
+   "group": "snri",
+   "brands": [
+    "effexor"
+   ]
+  },
+  "trazodone": {
+   "group": "sedative_antidepressant",
+   "brands": [
+    "desyrel"
+   ]
+  },
+  "mirtazapine": {
+   "group": "sedative_antidepressant",
+   "brands": [
+    "remeron"
+   ]
+  },
+  "digoxin": {
+   "group": "cardiac_glycoside",
+   "brands": [
+    "lanoxin"
+   ],
+   "highRisk": true
+  },
+  "diltiazem": {
+   "group": "ccb_nondhp",
+   "brands": [
+    "cardizem"
+   ]
+  },
+  "verapamil": {
+   "group": "ccb_nondhp",
+   "brands": [
+    "calan"
+   ]
+  },
+  "docusate": {
+   "group": "stool_softener",
+   "brands": [
+    "colace"
+   ],
+   "otc": true
+  },
+  "senna": {
+   "group": "laxative",
+   "brands": [
+    "senokot",
+    "sennosides"
+   ],
+   "otc": true
+  },
+  "polyethylene glycol": {
+   "group": "laxative",
+   "brands": [
+    "miralax"
+   ],
+   "otc": true
+  },
+  "donepezil": {
+   "group": "cholinesterase_inhibitor",
+   "brands": [
+    "aricept"
+   ]
+  },
+  "memantine": {
+   "group": "nmda",
+   "brands": [
+    "namenda"
+   ]
+  },
+  "empagliflozin": {
+   "group": "sglt2",
+   "brands": [
+    "jardiance"
+   ]
+  },
+  "dapagliflozin": {
+   "group": "sglt2",
+   "brands": [
+    "farxiga"
+   ]
+  },
+  "canagliflozin": {
+   "group": "sglt2",
+   "brands": [
+    "invokana"
+   ]
+  },
+  "enalapril": {
+   "group": "ace_inhibitor",
+   "brands": [
+    "vasotec"
+   ]
+  },
+  "lisinopril": {
+   "group": "ace_inhibitor",
+   "brands": [
+    "prinivil",
+    "zestril"
+   ]
+  },
+  "ramipril": {
+   "group": "ace_inhibitor",
+   "brands": [
+    "altace"
+   ]
+  },
+  "benazepril": {
+   "group": "ace_inhibitor",
+   "brands": [
+    "lotensin"
+   ]
+  },
+  "losartan": {
+   "group": "arb",
+   "brands": [
+    "cozaar"
+   ]
+  },
+  "valsartan": {
+   "group": "arb",
+   "brands": [
+    "diovan"
+   ]
+  },
+  "irbesartan": {
+   "group": "arb",
+   "brands": [
+    "avapro"
+   ]
+  },
+  "olmesartan": {
+   "group": "arb",
+   "brands": [
+    "benicar"
+   ]
+  },
+  "sacubitril-valsartan": {
+   "group": "arni",
+   "brands": [
+    "entresto"
+   ]
+  },
+  "esomeprazole": {
+   "group": "ppi",
+   "brands": [
+    "nexium"
+   ],
+   "otc": true
+  },
+  "omeprazole": {
+   "group": "ppi",
+   "brands": [
+    "prilosec"
+   ],
+   "otc": true
+  },
+  "pantoprazole": {
+   "group": "ppi",
+   "brands": [
+    "protonix"
+   ]
+  },
+  "lansoprazole": {
+   "group": "ppi",
+   "brands": [
+    "prevacid"
+   ],
+   "otc": true
+  },
+  "famotidine": {
+   "group": "h2_blocker",
+   "brands": [
+    "pepcid"
+   ],
+   "otc": true
+  },
+  "folic acid": {
+   "group": "vitamin",
+   "brands": [
+    "folate"
+   ],
+   "otc": true
+  },
+  "furosemide": {
+   "group": "loop_diuretic",
+   "brands": [
+    "lasix"
+   ]
+  },
+  "torsemide": {
+   "group": "loop_diuretic",
+   "brands": [
+    "demadex"
+   ]
+  },
+  "bumetanide": {
+   "group": "loop_diuretic",
+   "brands": [
+    "bumex"
+   ]
+  },
+  "hydrochlorothiazide": {
+   "group": "thiazide",
+   "brands": [
+    "hctz",
+    "microzide"
+   ]
+  },
+  "chlorthalidone": {
+   "group": "thiazide",
+   "brands": [
+    "thalitone"
+   ]
+  },
+  "spironolactone": {
+   "group": "mra",
+   "brands": [
+    "aldactone"
+   ]
+  },
+  "eplerenone": {
+   "group": "mra",
+   "brands": [
+    "inspra"
+   ]
+  },
+  "gabapentin": {
+   "group": "gabapentinoid",
+   "brands": [
+    "neurontin"
+   ]
+  },
+  "pregabalin": {
+   "group": "gabapentinoid",
+   "brands": [
+    "lyrica"
+   ]
+  },
+  "glipizide": {
+   "group": "sulfonylurea",
+   "brands": [
+    "glucotrol",
+    "glucotrol xl"
+   ]
+  },
+  "glyburide": {
+   "group": "sulfonylurea",
+   "brands": [
+    "diabeta",
+    "micronase"
+   ]
+  },
+  "glimepiride": {
+   "group": "sulfonylurea",
+   "brands": [
+    "amaryl"
+   ]
+  },
+  "metformin": {
+   "group": "biguanide",
+   "brands": [
+    "glucophage",
+    "glucophage xr",
+    "glumetza",
+    "fortamet"
+   ]
+  },
+  "sitagliptin": {
+   "group": "dpp4",
+   "brands": [
+    "januvia"
+   ]
+  },
+  "linagliptin": {
+   "group": "dpp4",
+   "brands": [
+    "tradjenta"
+   ]
+  },
+  "pioglitazone": {
+   "group": "tzd",
+   "brands": [
+    "actos"
+   ]
+  },
+  "semaglutide": {
+   "group": "glp1",
+   "brands": [
+    "ozempic",
+    "rybelsus",
+    "wegovy"
+   ]
+  },
+  "dulaglutide": {
+   "group": "glp1",
+   "brands": [
+    "trulicity"
+   ]
+  },
+  "liraglutide": {
+   "group": "glp1",
+   "brands": [
+    "victoza",
+    "saxenda"
+   ]
+  },
+  "tirzepatide": {
+   "group": "glp1",
+   "brands": [
+    "mounjaro",
+    "zepbound"
+   ]
+  },
+  "insulin glargine": {
+   "group": "basal_insulin",
+   "brands": [
+    "lantus",
+    "basaglar",
+    "toujeo",
+    "semglee"
+   ],
+   "highRisk": true
+  },
+  "insulin detemir": {
+   "group": "basal_insulin",
+   "brands": [
+    "levemir"
+   ],
+   "highRisk": true
+  },
+  "insulin degludec": {
+   "group": "basal_insulin",
+   "brands": [
+    "tresiba"
+   ],
+   "highRisk": true
+  },
+  "insulin lispro": {
+   "group": "rapid_insulin",
+   "brands": [
+    "humalog",
+    "admelog",
+    "lyumjev"
+   ],
+   "highRisk": true
+  },
+  "insulin aspart": {
+   "group": "rapid_insulin",
+   "brands": [
+    "novolog",
+    "fiasp"
+   ],
+   "highRisk": true
+  },
+  "insulin nph": {
+   "group": "basal_insulin",
+   "brands": [
+    "humulin n",
+    "novolin n"
+   ],
+   "highRisk": true
+  },
+  "hydralazine": {
+   "group": "vasodilator",
+   "brands": [
+    "apresoline"
+   ]
+  },
+  "isosorbide mononitrate": {
+   "group": "nitrate",
+   "brands": [
+    "imdur"
+   ]
+  },
+  "nitroglycerin": {
+   "group": "nitrate",
+   "brands": [
+    "nitrostat"
+   ]
+  },
+  "hydrocodone-acetaminophen": {
+   "group": "opioid",
+   "brands": [
+    "norco",
+    "vicodin"
+   ],
+   "highRisk": true
+  },
+  "oxycodone": {
+   "group": "opioid",
+   "brands": [
+    "roxicodone",
+    "oxycontin"
+   ],
+   "highRisk": true
+  },
+  "oxycodone-acetaminophen": {
+   "group": "opioid",
+   "brands": [
+    "percocet"
+   ],
+   "highRisk": true
+  },
+  "tramadol": {
+   "group": "opioid",
+   "brands": [
+    "ultram"
+   ],
+   "highRisk": true
+  },
+  "morphine": {
+   "group": "opioid",
+   "brands": [
+    "ms contin"
+   ],
+   "highRisk": true
+  },
+  "hydromorphone": {
+   "group": "opioid",
+   "brands": [
+    "dilaudid"
+   ],
+   "highRisk": true
+  },
+  "hydroxychloroquine": {
+   "group": "dmard",
+   "brands": [
+    "plaquenil"
+   ]
+  },
+  "methotrexate": {
+   "group": "dmard",
+   "brands": [
+    "trexall",
+    "otrexup",
+    "rasuvo"
+   ],
+   "highRisk": true
+  },
+  "sulfasalazine": {
+   "group": "dmard",
+   "brands": [
+    "azulfidine"
+   ]
+  },
+  "leflunomide": {
+   "group": "dmard",
+   "brands": [
+    "arava"
+   ]
+  },
+  "adalimumab": {
+   "group": "biologic",
+   "brands": [
+    "humira"
+   ]
+  },
+  "etanercept": {
+   "group": "biologic",
+   "brands": [
+    "enbrel"
+   ]
+  },
+  "prednisone": {
+   "group": "corticosteroid",
+   "brands": [
+    "deltasone"
+   ]
+  },
+  "prednisolone": {
+   "group": "corticosteroid",
+   "brands": [
+    "orapred",
+    "prelone"
+   ]
+  },
+  "methylprednisolone": {
+   "group": "corticosteroid",
+   "brands": [
+    "medrol"
+   ]
+  },
+  "dexamethasone": {
+   "group": "corticosteroid",
+   "brands": [
+    "decadron"
+   ]
+  },
+  "levetiracetam": {
+   "group": "antiepileptic",
+   "brands": [
+    "keppra"
+   ],
+   "highRisk": true
+  },
+  "lamotrigine": {
+   "group": "antiepileptic",
+   "brands": [
+    "lamictal"
+   ],
+   "highRisk": true
+  },
+  "valproate": {
+   "group": "antiepileptic",
+   "brands": [
+    "depakote",
+    "divalproex"
+   ],
+   "highRisk": true
+  },
+  "carbamazepine": {
+   "group": "antiepileptic",
+   "brands": [
+    "tegretol"
+   ],
+   "highRisk": true
+  },
+  "phenytoin": {
+   "group": "antiepileptic",
+   "brands": [
+    "dilantin"
+   ],
+   "highRisk": true
+  },
+  "topiramate": {
+   "group": "antiepileptic",
+   "brands": [
+    "topamax"
+   ]
+  },
+  "lithium": {
+   "group": "lithium",
+   "brands": [
+    "lithobid"
+   ],
+   "highRisk": true
+  },
+  "levothyroxine": {
+   "group": "thyroid",
+   "brands": [
+    "synthroid",
+    "levoxyl",
+    "unithroid",
+    "euthyrox"
+   ]
+  },
+  "montelukast": {
+   "group": "leukotriene",
+   "brands": [
+    "singulair"
+   ]
+  },
+  "nitrofurantoin": {
+   "group": "antibiotic_other",
+   "brands": [
+    "macrobid"
+   ]
+  },
+  "sulfamethoxazole-trimethoprim": {
+   "group": "sulfonamide_abx",
+   "brands": [
+    "bactrim",
+    "septra",
+    "smx-tmp",
+    "tmp-smx"
+   ]
+  },
+  "ciprofloxacin": {
+   "group": "fluoroquinolone",
+   "brands": [
+    "cipro"
+   ]
+  },
+  "levofloxacin": {
+   "group": "fluoroquinolone",
+   "brands": [
+    "levaquin"
+   ]
+  },
+  "doxycycline": {
+   "group": "tetracycline",
+   "brands": [
+    "vibramycin"
+   ]
+  },
+  "ondansetron": {
+   "group": "antiemetic",
+   "brands": [
+    "zofran"
+   ]
+  },
+  "potassium chloride": {
+   "group": "potassium",
+   "brands": [
+    "klor-con",
+    "k-dur",
+    "kcl"
+   ]
+  },
+  "prazosin": {
+   "group": "alpha_blocker",
+   "brands": [
+    "minipress"
+   ]
+  },
+  "tamsulosin": {
+   "group": "alpha_blocker_uro",
+   "brands": [
+    "flomax"
+   ]
+  },
+  "finasteride": {
+   "group": "5ari",
+   "brands": [
+    "proscar"
+   ]
+  },
+  "latanoprost": {
+   "group": "glaucoma",
+   "brands": [
+    "xalatan"
+   ]
+  },
+  "timolol": {
+   "group": "glaucoma",
+   "brands": [
+    "timoptic"
+   ]
+  },
+  "tiotropium": {
+   "group": "lama",
+   "brands": [
+    "spiriva"
+   ]
+  },
+  "ipratropium": {
+   "group": "sama",
+   "brands": [
+    "atrovent"
+   ]
+  },
+  "cyclobenzaprine": {
+   "group": "muscle_relaxant",
+   "brands": [
+    "flexeril"
+   ]
+  },
+  "tizanidine": {
+   "group": "muscle_relaxant",
+   "brands": [
+    "zanaflex"
+   ]
+  },
+  "zolpidem": {
+   "group": "hypnotic",
+   "brands": [
+    "ambien"
+   ]
+  },
+  "melatonin": {
+   "group": "supplement",
+   "otc": true
+  },
+  "fish oil": {
+   "group": "supplement",
+   "brands": [
+    "omega-3",
+    "lovaza"
+   ],
+   "otc": true
+  },
+  "ferrous sulfate": {
+   "group": "supplement",
+   "brands": [
+    "feosol",
+    "iron"
+   ],
+   "otc": true
+  },
+  "magnesium oxide": {
+   "group": "supplement",
+   "brands": [
+    "mag-ox"
+   ],
+   "otc": true
+  },
+  "famotidine-calcium": {
+   "group": "h2_blocker",
+   "otc": true
+  },
+  "sumatriptan": {
+   "group": "triptan",
+   "brands": [
+    "imitrex"
+   ]
+  },
+  "ezetimibe": {
+   "group": "lipid_other",
+   "brands": [
+    "zetia"
+   ]
+  },
+  "clonidine": {
+   "group": "central_alpha",
+   "brands": [
+    "catapres"
+   ]
+  },
+  "methocarbamol": {
+   "group": "muscle_relaxant",
+   "brands": [
+    "robaxin"
+   ]
+  },
+  "nicotine": {
+   "group": "nicotine",
+   "brands": [
+    "nicoderm",
+    "nicorette"
+   ],
+   "otc": true
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "title": "Outpatient psychiatry visit after an inpatient psychiatric stay",
+  "description": "Marcus Delgado, 34, seen by his outpatient psychiatrist 18 days after an inpatient psychiatric stay, with the hospital discharge summary and discharge medication list, an outpatient psychiatry note from August, the PCP medication list, his own scanned medicine list and a pharmacy fill history; it tests stopped but still taking, duplicate SSRIs, formulation (SR vs XL), frequency (nightly vs as needed), dose and omission discrepancies.",
+  "patient": { "name": "Marcus Delgado", "dob": "1992-03-18", "sex": "male" },
+  "reconcile": { "date": "2026-12-08", "setting": "Outpatient psychiatry follow-up after inpatient discharge" },
+  "scanned": [5]
+}

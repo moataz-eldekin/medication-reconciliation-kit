@@ -1,0 +1,7 @@
+{
+  "title": "Rheumatology visit for RA with CKD on methotrexate",
+  "description": "Evelyn Marchetti, 63, with rheumatoid arthritis and CKD stage 3b at a rheumatology follow-up, with an outside hospital discharge list, the last rheumatology note, a nephrology consult, her lab report, a pharmacy fill history, her own scanned medicine list and a misfiled lab report for a different patient; it tests a weekly vs daily methotrexate frequency error, two dose mismatches (prednisone taper, kidney-adjusted hydroxychloroquine), an omission and duplicate OTC NSAIDs, and that the other patient's page is excluded.",
+  "patient": { "name": "Evelyn Marchetti", "dob": "1963-02-09", "sex": "female" },
+  "reconcile": { "date": "2026-12-09", "setting": "Rheumatology follow-up visit" },
+  "scanned": [7]
+}

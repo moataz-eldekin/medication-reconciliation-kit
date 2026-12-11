@@ -1,0 +1,7 @@
+{
+  "title": "ED admission after a fall on anticoagulation",
+  "description": "Frank J. Delgado, 79, admitted from the ED after a fall, with the ED note, his daughter's typed medicine list (scanned), a pharmacy fill history, a cardiology note that switched warfarin to apixaban, a PCP note and a misfiled pharmacy page for a different patient with a similar name; it tests stopped but still filled, duplicate anticoagulants, dose, frequency and fill gap discrepancies, and that the other patient's page is excluded.",
+  "patient": { "name": "Frank J. Delgado", "dob": "1947-05-09", "sex": "male" },
+  "reconcile": { "date": "2026-11-04", "setting": "Hospital admission from the emergency department" },
+  "scanned": [2]
+}

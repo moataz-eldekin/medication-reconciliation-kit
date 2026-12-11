@@ -1,0 +1,7 @@
+{
+  "title": "Post-discharge heart failure visit",
+  "description": "Walter Okafor, 71, seen by his PCP 7 days after a heart failure admission, with the hospital discharge list, a discharge summary excerpt, a PCP note from before the admission, a pharmacy fill history, a scanned pill bottle review and today's intake sheet; it tests dose and frequency, formulation, stopped but still taking, omission and duplicate discrepancies.",
+  "patient": { "name": "Walter Okafor", "dob": "1955-03-18", "sex": "male" },
+  "reconcile": { "date": "2026-11-19", "setting": "Post-discharge primary care visit" },
+  "scanned": [5]
+}

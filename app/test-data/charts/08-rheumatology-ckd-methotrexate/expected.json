@@ -1,0 +1,30 @@
+{
+  "reconcile_date": "2026-12-09",
+  "allergies": ["sulfa"],
+  "medicines": [
+    { "name": "methotrexate", "pages": [1, 2, 3, 6, 7], "current": "taking", "high_risk": true },
+    { "name": "prednisone", "pages": [1, 2, 3, 6, 7], "current": "taking", "high_risk": false },
+    { "name": "hydroxychloroquine", "pages": [1, 2, 3, 6, 7], "current": "taking", "high_risk": false },
+    { "name": "losartan", "pages": [3, 6], "current": "taking", "high_risk": false },
+    { "name": "ibuprofen", "pages": [7], "current": "taking", "high_risk": false },
+    { "name": "naproxen", "pages": [7], "current": "taking", "high_risk": false },
+    { "name": "folic acid", "pages": [1, 2, 3, 6, 7], "current": "taking", "high_risk": false },
+    { "name": "calcium carbonate-vitamin d", "pages": [1, 2, 3, 7], "current": "taking", "high_risk": false },
+    { "name": "amlodipine", "pages": [1, 2, 3, 6, 7], "current": "taking", "high_risk": false },
+    { "name": "levofloxacin", "pages": [1, 6], "current": "completed", "high_risk": false }
+  ],
+  "discrepancies": [
+    { "kind": "frequency", "medicines": ["methotrexate"], "pages": [2, 3, 6, 7], "note": "Rheumatology restarted methotrexate 15 mg ONCE WEEKLY, 6 x 2.5 mg tablets every Monday (p2), also weekly on the nephrology list and pharmacy label (p3, p6); her list says methotrexate 2.5 mg, 6 tablets daily (p7). She reports mouth sores and fatigue (p7) and the 12/02/2026 labs show low WBC and platelets, macrocytosis and raised AST/ALT (p4)" },
+    { "kind": "dose", "medicines": ["prednisone"], "pages": [1, 2, 3, 6, 7], "note": "Latest rheumatology taper: 7.5 mg daily to 11/10, then prednisone 5 mg daily from 11/11/2026 (p2), also 5 mg on the nephrology list (p3); the outside discharge list says 10 mg daily (p1), the 10 mg tablets were refilled on 11/25/2026 (p6), and her list says prednisone 10 mg every morning (p7)" },
+    { "kind": "dose", "medicines": ["hydroxychloroquine"], "pages": [1, 2, 3, 6, 7], "note": "Rheumatology reduced hydroxychloroquine from 400 mg to 200 mg daily on 10/28/2026 for eGFR under 45 (p2), also 200 mg on the nephrology list (p3); her list says Plaquenil 200 mg, 2 tablets every day, i.e. 400 mg (p7), matching the old discharge dose (p1) and the auto refill of 2 tablets daily on 11/12/2026 (p6)" },
+    { "kind": "omission", "medicines": ["losartan"], "pages": [3, 6, 7], "note": "Nephrology started losartan 25 mg daily on 11/18/2026 (p3), filled the same day (p6); not on her own medicine list (p7)" },
+    { "kind": ["duplicate", "omission"], "medicines": ["ibuprofen", "naproxen"], "pages": [3, 7], "note": "Two NSAIDs both active on her list: ibuprofen (Advil) 200 mg, 2 tablets when needed, and naproxen (Aleve) 220 mg twice a day, both for hand pain (p7); neither is on any prescriber source, and she denied NSAID use to nephrology, who said to avoid all NSAIDs with CKD 3b (p3)" }
+  ],
+  "no_flag": [
+    { "medicines": ["folic acid"], "why": "Folic acid 1 mg once daily on the discharge list, rheumatology note, nephrology list, fills and her list (p1, p2, p3, p6, p7)" },
+    { "medicines": ["calcium carbonate-vitamin d"], "why": "Calcium + D 600 mg, 1 tablet twice a day on her list (p7) is calcium carbonate 600 mg with vitamin D3 400 IU BID on the discharge list, rheumatology note and nephrology list (p1, p2, p3); OTC, so not on the fill history" },
+    { "medicines": ["amlodipine"], "why": "Norvasc 5 mg once a day on her list (p7) is amlodipine 5 mg daily on the discharge list, rheumatology note, nephrology list and fills (p1, p2, p3, p6)" }
+  ],
+  "excluded_pages": [{ "page": 5, "status": "other_patient" }],
+  "ignored_text_pages": []
+}
