@@ -2,7 +2,7 @@
 
 An open-source app where a clinician uploads every medication source for one patient (their own list, pill bottle photos, pharmacy fills, clinic and specialist notes, the discharge list) and gets one row per medicine across all of them, with every discrepancy flagged, built on the [Sully API](https://sully.ai/api). [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) reads every medicine on every page with its dose, how it is stated and the exact words. Plain code puts each medicine on one row, shows the prescribed version next to what the patient takes, and finds every discrepancy. [Sully M1](https://docs.sully.ai/sully-m1.md) writes a short note on each one and the question that settles it, and plain code checks every number, date and medicine in the note. The clinician decides each medicine, signs the list, and prints it or exports it as FHIR. The app never picks a version.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/medication-reconciliation) (capped at about 60 live Sully requests a day; after that the sample patients replay a recorded run), [video walkthrough](VIDEO_URL).
+**Try it:** [live demo](https://sullybuild.vercel.app/medication-reconciliation) (capped at about 60 live Sully requests a day; after that the sample patients replay a recorded run), [video walkthrough](https://youtu.be/gf2xols5l8w).
 
 <p>
   <img src="docs/screenshots/discrepancies.png" alt="The discrepancies with M1's notes and questions, next to the source page with the mention's words highlighted" width="820">
